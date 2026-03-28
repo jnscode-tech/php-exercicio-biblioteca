@@ -13,6 +13,8 @@
     <a href="index.php">Início</a>
     <a href="livros.php">Acervo</a>
     <a href="cadastrar.php">Cadastrar Livro</a>
+    <a href="excluir.php">Excluir Livro</a>
+
 </div>
     
 </body>
